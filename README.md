@@ -4,8 +4,8 @@
 
 Bir perakende şirketinin 2014-2017 satış verisini inceleyerek kârlılığı düşüren faktörleri belirlediğim uçtan uca bir veri analizi projesi.
 
-![Genel Bakış](genel_bakis.png)
-![İndirim Analizi](indirim_analizi.png)
+![Genel Bakış](genel_bakis.PNG)
+![İndirim Analizi](indirim_analizi.PNG)
 ---
 
 ## Proje Özeti
