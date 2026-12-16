@@ -4,9 +4,8 @@
 
 Bir perakende şirketinin 2014-2017 satış verisini inceleyerek kârlılığı düşüren faktörleri belirlediğim uçtan uca bir veri analizi projesi.
 
-![Genel Bakış](images/genel_bakis.png)
-![İndirim Analizi](images/indirim_analizi.png)
-
+![Genel Bakış](genel_bakis.png)
+![İndirim Analizi](indirim_analizi.png)
 ---
 
 ## Proje Özeti
@@ -54,7 +53,7 @@ Veri setinde ürün maliyeti ve nakliye bilgisi bulunmuyor. Zararın bir kısmı
 | `superstore_analiz.sql` | Tüm SQL sorguları, açıklamalarıyla |
 | `superstore_dashboard.pbix` | Power BI dashboard dosyası |
 | `superstore_dashboard.pdf` | Dashboard'un PDF çıktısı |
-| `images/` | Dashboard ekran görüntüleri |
+| `*.png` | Dashboard ekran görüntüleri |
 
 ---
 
